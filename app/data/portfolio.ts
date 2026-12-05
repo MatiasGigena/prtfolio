@@ -47,7 +47,7 @@ export const PROJECTS: readonly PortfolioProject[] = [
   {
     title: '????',
     image: '/images/project-coming-soon.png',
-    href: 'https://vercel.com/matiasgigena/pi-food-main-matias-gigena',
+    href: 'https://github.com/MatiasGigena?tab=repositories',
     description: 'Time will tell . . .',
   },
 ];

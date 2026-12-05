@@ -96,6 +96,14 @@ describe('content', () => {
     );
   });
 
+  it('sends every project link to GitHub', () => {
+    for (const project of PROJECTS) {
+      const url = new URL(project.href);
+      expect(url.hostname, project.title).toBe('github.com');
+      expect(url.pathname, project.title).toMatch(/^\/MatiasGigena(\/|$)/);
+    }
+  });
+
   it('lists each social network once', () => {
     expect(unique(CONTACT.socials.map((social) => social.network))).toBe(true);
   });
