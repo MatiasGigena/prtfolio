@@ -85,6 +85,17 @@ describe('content', () => {
     }
   });
 
+  it('features LADE, Mauxi and Persistence, each linked to its public GitHub repository', () => {
+    const featured = PROJECTS.filter((project) => project.href.startsWith('https://github.com/MatiasGigena/'));
+    expect(featured.map((project) => [project.title, new URL(project.href).pathname])).toEqual(
+      expect.arrayContaining([
+        ['LADE', '/MatiasGigena/LADE'],
+        ['Mauxi', '/MatiasGigena/Mauxi'],
+        ['Persistence', '/MatiasGigena/Persistence'],
+      ]),
+    );
+  });
+
   it('lists each social network once', () => {
     expect(unique(CONTACT.socials.map((social) => social.network))).toBe(true);
   });

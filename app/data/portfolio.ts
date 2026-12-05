@@ -27,22 +27,22 @@ export const WORK_STATEMENT =
 
 export const PROJECTS: readonly PortfolioProject[] = [
   {
-    title: 'Rekon',
-    image: '/images/project-rekon.png',
-    href: 'https://www.rekonmedia.com/',
-    description: 'Design & Development',
+    title: 'LADE',
+    image: '/images/project-lade.webp',
+    href: 'https://github.com/MatiasGigena/LADE',
+    description: 'Agentic development environment',
   },
   {
-    title: 'Nexiafy',
-    image: '/images/project-nexiafy.avif',
-    href: 'https://nexiafy.useteam.io/',
-    description: 'Design & Development',
+    title: 'Mauxi',
+    image: '/images/project-mauxi.webp',
+    href: 'https://github.com/MatiasGigena/Mauxi',
+    description: 'Responsive accessibility audits',
   },
   {
-    title: 'Huntek',
-    image: '/images/project-huntek.png',
-    href: 'https://huntek-website.vercel.app/',
-    description: 'Design & Development & Interaction',
+    title: 'Persistence',
+    image: '/images/project-persistence.webp',
+    href: 'https://github.com/MatiasGigena/Persistence',
+    description: 'A never-ending agent chat',
   },
   {
     title: '????',
