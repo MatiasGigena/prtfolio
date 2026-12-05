@@ -44,9 +44,10 @@ body {
   transform: scale(0.97);
 }
 
-/* Section links are plain anchors. While Lenis runs (wide screens with a mouse), SmoothScroll
-   intercepts them and glides with Lenis; everywhere else the browser scrolls. CSS smoothing stays
-   off while Lenis runs, because it would also smooth every position Lenis writes on each frame. */
+/* Section links are plain anchors. While Lenis runs (any device, unless reduced motion is asked
+   for), SmoothScroll intercepts them and glides with Lenis; otherwise the browser scrolls. CSS
+   smoothing stays off while Lenis runs, because it would also smooth every position Lenis writes on
+   each frame. */
 @media (prefers-reduced-motion: no-preference) {
   html:not(.lenis) {
     scroll-behavior: smooth;
