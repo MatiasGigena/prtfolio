@@ -126,7 +126,7 @@ export const ABOUT: AboutContent = {
       id: 'place',
       word: 'Place',
       question: 'Where are you?',
-      answer: 'In Buenos Aires, working at UseTeam. I work in Spanish and in English (C1).',
+      answer: 'In Buenos Aires, working at UseTeam. I work in Spanish and in English (C2).',
     },
     {
       id: 'direction',
